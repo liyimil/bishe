@@ -1,0 +1,316 @@
+{
+  "comment": "校园文档采集清单。status: pending=待抓取, done=已采集, campus=需校内网/VPN, manual=需人工获取, dead=死链(服务器文件已清理)。",
+  "documents": [
+    {
+      "domain": "jiaowu",
+      "title": "南京航空航天大学本科生学籍管理办法",
+      "url": "https://rw.nuaa.edu.cn/2019/0107/c4889a147165/page.htm",
+      "status": "done",
+      "notes": "8438字, 教务域核心语料"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "本科课程考核管理办法",
+      "url": "",
+      "status": "done",
+      "notes": "已入库(校教字〔2023〕65号,3071字)"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "本科生转专业实施办法",
+      "url": "https://aao.nuaa.edu.cn/2017/0926/c8067a170911/page.htm",
+      "status": "done",
+      "notes": "教务部站点限校内IP"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "学士学位授予管理办法",
+      "url": "https://aao.nuaa.edu.cn/2017/0104/c8067a170909/page.htm",
+      "status": "done"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "本科生学分制收费管理办法",
+      "url": "https://aao.nuaa.edu.cn/2017/0104/c8067a170908/page.htm",
+      "status": "done"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "本科生毕业设计工作管理办法",
+      "url": "",
+      "status": "done",
+      "notes": "已入库(校教字〔2023〕64号,7955字)"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "2026-2027学年选课通知",
+      "url": "",
+      "status": "done",
+      "notes": "附件已入库(意愿值说明/操作手册);通知正文与常见问题待补"
+    },
+    {
+      "domain": "jiangxuejin",
+      "title": "本科生评优评奖工作实施办法(校学字〔2024〕3号)",
+      "url": "",
+      "status": "done",
+      "notes": "已入库(校学字〔2024〕3号,8001字)"
+    },
+    {
+      "domain": "jiangxuejin",
+      "title": "学生临时困难补助管理办法",
+      "url": "https://www.graduate.nuaa.edu.cn/2026/0530/c13555a400512/page.htm",
+      "status": "done",
+      "notes": "1593字, 全校通用"
+    },
+    {
+      "domain": "jiangxuejin",
+      "title": "家庭经济困难学生资助实施办法",
+      "url": "https://www.graduate.nuaa.edu.cn/2026/0530/c13555a400507/page.htm",
+      "status": "done",
+      "notes": "1581字, 全校通用"
+    },
+    {
+      "domain": "jiangxuejin",
+      "title": "学生勤工助学管理办法",
+      "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/1d/d1/a97d04c14aabb35a4dae2e792d49/5a2b934a-a0e2-4cc8-8b96-f78979135188.doc",
+      "status": "dead",
+      "notes": "服务器文件已清理(404), 页面仍挂链接; 电子版随学生手册发放, 需校内获取"
+    },
+    {
+      "domain": "jiangxuejin",
+      "title": "研究生奖助学金管理办法",
+      "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/f6/15/c7c8b74448cabe2febe95a642b23/112d6ef3-23e9-47e3-9e70-cc70d7b495dd.pdf",
+      "status": "dead",
+      "notes": "404死链"
+    },
+    {
+      "domain": "jiangxuejin",
+      "title": "研究生国家奖学金评选通知(参考)",
+      "url": "https://www.graduate.nuaa.edu.cn/2026/0920/c2145a411400/page.htm",
+      "status": "done",
+      "notes": "934字, 研究生口径补充语料"
+    },
+    {
+      "domain": "sushe",
+      "title": "标准化学生宿舍住宿管理办法",
+      "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/52/19/40c8f619494aa7d6e48e85a2b9c4/200d57f7-28ec-4c90-ad3b-788a7d6c44bb.doc",
+      "status": "dead",
+      "notes": "404死链; 2021修订版在学生手册内, 建议校内网从学工处获取手册电子版后放入本目录"
+    },
+    {
+      "domain": "sushe",
+      "title": "学生公寓安全管理规定",
+      "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/74/3f/8bd4e8a84c8da4820ff634410cb0/71a43c72-d75f-4cd4-a29c-d079711c6f40.doc",
+      "status": "dead",
+      "notes": "404死链, 同上"
+    },
+    {
+      "domain": "sushe",
+      "title": "机电学院学生违反住宿管理规定情况通报(2025)",
+      "url": "https://cmee.nuaa.edu.cn/2025/0926/c17775a384197/page.htm",
+      "status": "done",
+      "notes": "已采集"
+    },
+    {
+      "domain": "sushe",
+      "title": "机电学院学生违反住宿管理规定处分情况通报(2024)",
+      "url": "https://cmee.nuaa.edu.cn/2024/0930/c17775a354958/page.htm",
+      "status": "done"
+    },
+    {
+      "domain": "sushe",
+      "title": "机电学院本科生考试违纪及处分情况通报(2024)",
+      "url": "https://cmee.nuaa.edu.cn/2024/0703/c17775a348676/page.htm",
+      "status": "done"
+    },
+    {
+      "domain": "tushuguan",
+      "title": "图书借阅规则",
+      "url": "",
+      "status": "manual",
+      "notes": "lib.nuaa.edu.cn页面为JS动态加载(规则修订2015/最后编辑2017, 数量期限需核实现行版); 浏览器打开后复制正文或从F12网络请求找直链"
+    },
+    {
+      "domain": "tushuguan",
+      "title": "图书馆违章处理工作规则",
+      "url": "",
+      "status": "manual",
+      "notes": "同上"
+    },
+    {
+      "domain": "tushuguan",
+      "title": "图书馆馆内公共空间管理规定(2025年10月发布)",
+      "url": "",
+      "status": "done",
+      "notes": "已入库(2909字,2025-10-30发布,图字旧版废止)"
+    },
+    {
+      "domain": "baoxiu",
+      "title": "后勤保障部服务热线总表",
+      "url": "https://nhhq.nuaa.edu.cn/fwrx/list.htm",
+      "status": "done",
+      "notes": "411字, 含三校区水电/土木综合报修电话、公寓服务电话等"
+    },
+    {
+      "domain": "baoxiu",
+      "title": "后勤线上报修入口指引",
+      "url": "",
+      "status": "manual",
+      "notes": "报修系统为hqfw.nuaa.edu.cn(需登录); 建议参考nhhq.nuaa.edu.cn首页+实际使用体验整理报修流程说明文档; 班车时刻栏目(jjl/tmh)也可作综合语料"
+    },
+    {
+      "domain": "zonghe",
+      "title": "学生管理规定",
+      "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/8e/2c/78010c0240828efec84ee61a9387/bcda480e-ce40-4cdf-b05a-e9bf77fc574e.doc",
+      "status": "dead",
+      "notes": "404死链, 内容在学生手册内"
+    },
+    {
+      "domain": "zonghe",
+      "title": "学生违纪处分办法",
+      "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/9d/be/85054a684a689b36b37f8e65d78e/1c172eb6-f27b-4982-85ff-5cf64b3abf61.doc",
+      "status": "done",
+      "notes": "已入库2025版(校学字〔2025〕5号),旧版标失效"
+    },
+    {
+      "domain": "zonghe",
+      "title": "学生申诉管理办法",
+      "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/17/85/5961ad4f47949a616fc206b14829/67f64a58-747b-4394-a806-3d35462ec280.doc",
+      "status": "dead",
+      "notes": "404死链"
+    },
+    {
+      "domain": "zonghe",
+      "title": "学生警示通告暂行办法",
+      "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/d1/e8/2acb6ac84d32994588ef4d831ed1/ead32dd6-5ac5-4690-b8d5-48a823bfd511.doc",
+      "status": "dead",
+      "notes": "404死链"
+    },
+    {
+      "domain": "zonghe",
+      "title": "学生通令嘉奖暂行办法",
+      "url": "https://www.graduate.nuaa.edu.cn/2026/0530/c13555a400506/page.htm",
+      "status": "done",
+      "notes": "1573字"
+    },
+    {
+      "domain": "zonghe",
+      "title": "收费管理办法",
+      "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/f4/ad/55f1b322430ca71103dca5b454b5/5cc664b9-29bc-4391-8d29-f5d6bdacfe01.doc",
+      "status": "dead",
+      "notes": "404死链"
+    },
+    {
+      "domain": "zonghe",
+      "title": "学生户口办理须知",
+      "url": "https://www.graduate.nuaa.edu.cn/_upload/article/files/38/e3/3815fa7348eb9bdd9d6c1f656162/6347e9ad-28fa-49be-8c49-ce4638f728f2.docx",
+      "status": "dead",
+      "notes": "404死链"
+    },
+    {
+      "domain": "zonghe",
+      "title": "学生手册(含宿舍规定/违纪处分/申诉办法等)",
+      "url": "",
+      "status": "manual",
+      "notes": "学生手册电子版是综合域+宿舍域的关键来源: 校内网学工处网站下载, 或向辅导员/学院教务获取; 空中课堂/迎新网站可能有往年版本"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "高等学校预防与处理学术不端行为办法(中华人民共和国教育部令第40号)",
+      "url": "https://www.graduate.nuaa.edu.cn/2018/0913/c13554a212455/page.htm",
+      "status": "done",
+      "notes": "2026-12-10爬取实测可达, 正文4615字, 栏目:学位工作; 学术诚信/论文作假处理, 学生高频咨询"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "学位论文作假行为处理办法(中华人民共和国教育部令第34号)",
+      "url": "https://www.graduate.nuaa.edu.cn/2018/0913/c13554a212458/page.htm",
+      "status": "done",
+      "notes": "2026-12-10爬取实测可达, 正文1695字, 栏目:学位工作"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "硕士研究生培养及管理主要工作流程",
+      "url": "https://www.graduate.nuaa.edu.cn/2015/0715/c13553a53407/page.htm",
+      "status": "done",
+      "notes": "2026-12-10爬取实测可达, 正文2035字, 栏目:培养文件"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "博士研究生培养及管理主要工作流程",
+      "url": "https://www.graduate.nuaa.edu.cn/2025/1226/c13553a390954/page.htm",
+      "status": "done",
+      "notes": "2026-12-10爬取实测可达, 正文1887字, 栏目:培养文件"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "机械工程专业培养方案",
+      "url": "https://cmee.nuaa.edu.cn/2023/0827/c11460a317443/page.htm",
+      "status": "done",
+      "notes": "2026-12-10爬取实测可达, 正文204字(偏短, 可能仅摘要/附件入口), 栏目:本科生培养"
+    },
+    {
+      "domain": "zonghe",
+      "title": "机电学院人员因私出国（境）办理流程",
+      "url": "https://cmee.nuaa.edu.cn/2023/0223/c17564a303460/page.htm",
+      "status": "done",
+      "notes": "2026-12-10爬取实测可达, 正文295字, 栏目:办事指南"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "本科民族特招生学籍管理补充规定",
+      "url": "https://aao.nuaa.edu.cn/2017/0104/c8067a170897/page.htm",
+      "status": "done",
+      "notes": "1116字"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "高水平运动员学籍管理补充规定",
+      "url": "https://aao.nuaa.edu.cn/2017/0104/c8067a170907/page.htm",
+      "status": "done",
+      "notes": "1533字"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "普通生优秀运动员学籍管理补充规定",
+      "url": "https://aao.nuaa.edu.cn/2017/0104/c8067a170906/page.htm",
+      "status": "done",
+      "notes": "607字"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "来华留学生学士学位授予办法",
+      "url": "https://aao.nuaa.edu.cn/2017/0104/c8067a170905/page.htm",
+      "status": "done",
+      "notes": "752字"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "来华留学本科生学籍管理办法",
+      "url": "https://aao.nuaa.edu.cn/2017/0104/c8067a170904/page.htm",
+      "status": "done",
+      "notes": "9699字"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "关于飞行技术专业学生学籍管理的补充规定",
+      "url": "https://aao.nuaa.edu.cn/2017/0104/c8067a170903/page.htm",
+      "status": "done",
+      "notes": "1735字"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "大学生艺术团团员管理规定",
+      "url": "https://aao.nuaa.edu.cn/2017/0104/c8067a170900/page.htm",
+      "status": "done",
+      "notes": "935字"
+    },
+    {
+      "domain": "jiaowu",
+      "title": "本科生学分制建设与管理暂行办法",
+      "url": "https://aao.nuaa.edu.cn/2017/0104/c8067a170898/page.htm",
+      "status": "done",
+      "notes": "4629字"
+    }
+  ]
+}

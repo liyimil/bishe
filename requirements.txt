@@ -1,0 +1,44 @@
+# 校园 RAG 问答助手 —— 运行环境
+# Python 3.10+
+# 安装：pip install -r requirements.txt
+# 另需在 bise/.env 中配置 DEEPSEEK_API_KEY / EMBEDDING_MODEL / CHAT_MODEL
+
+# --- 核心：RAG 推理与前端 ---
+openai>=1.50.0          # DeepSeek / 通义千问生成接口
+onnxruntime>=1.20.1
+tokenizers>=0.22.2
+requests>=2.31
+numpy>=1.26             # 向量矩阵与余弦检索
+gradio>=5.0             # Web 前端（本项目在 6.33.0 下开发验证）
+python-dotenv>=1.0      # 读取 .env
+
+# --- 数据采集与解析（scripts/collect_docs.py）---
+beautifulsoup4>=4.12    # 网页正文抽取、导航壳识别
+pypdf>=4.0              # PDF 正文解析
+python-docx>=1.1        # docx 正文与表格解析
+
+# --- 评测（eval/，规划中）---
+# rouge-score>=0.1.2    # Rouge-L
+# nltk>=3.8             # BLEU（中文需先分词）
+# jieba>=0.42           # 中文分词
+
+# --- LoRA 微调（scripts/train_lora.py，后期）---
+# torch>=2.1
+# transformers>=4.40
+# peft>=0.10
+# datasets>=2.19
+# accelerate>=0.30
+
+scikit-learn>=1.4
+
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.18
+pydantic>=2.8
+langchain-core==1.7.7
+
+pdfplumber>=0.11.4
+openpyxl>=3.1
+xlrd>=2.0
+rapidocr-onnxruntime>=1.4
+reportlab>=4.0

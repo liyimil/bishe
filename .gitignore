@@ -1,0 +1,44 @@
+.env
+__pycache__/
+*.pyc
+
+# 运行时产物（可重新生成，不入库）
+data/logs/
+# embedding 成本缓存(约1MB)，重建索引时自动重生
+data/vector_store/embed_cache.jsonl
+
+# 临时工作区（爬取缓存、备份、脚本草稿）
+.scratch/
+
+# 评测中间结果（作废口径，见 _superseded/README.md）
+eval/results/_superseded/
+
+# 注：embeddings.npy / meta.json / chunks.jsonl 是已建好的知识库，
+#     体积小(约250KB)且复现时无需再花 API 额度，建议入库。
+
+data/models/
+data/vector_store/embed_cache_*.jsonl
+.venv/
+# 公开仓库只跟踪源码、说明和脱敏演示，原始资料与实验运行记录保留在本地。
+/data/
+/开题报告/
+/nuaathesis-master/
+/任务书.txt
+/HANDOFF.md
+/eval/results/
+/docs/*
+!/docs/figures/
+!/docs/experiments.md
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+*.docx
+*.doc
+*.pdf
+*.xlsx
+*.xls
+*.onnx
+*.npz
+*.npy
